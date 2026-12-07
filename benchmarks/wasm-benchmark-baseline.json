@@ -1,0 +1,89 @@
+{
+  "benchmarked_at": "2026-12-07T06:40:15.808Z",
+  "node_version": "v22.23.1",
+  "dxf_tests": {
+    "clean_plate": {
+      "analytical_perimeter_mm": 425.6637,
+      "measured": {
+        "entity_count": 8,
+        "cut_length_mm": 425.6637,
+        "bbox_mm": [
+          100,
+          50
+        ],
+        "pierce_count_est": 5,
+        "duplicate_segments": 0,
+        "open_endpoints": 0
+      },
+      "error_pct": 0.000001
+    },
+    "defective_plate": {
+      "expected_open_endpoints": 2,
+      "expected_duplicates": 2,
+      "measured": {
+        "entity_count": 7,
+        "cut_length_mm": 512.3319,
+        "bbox_mm": [
+          100,
+          50
+        ],
+        "pierce_count_est": 2,
+        "duplicate_segments": 2,
+        "open_endpoints": 2
+      },
+      "defect_detection_pass": true
+    },
+    "batch_50_files_220_entities": {
+      "total_ms": 22.16,
+      "ms_per_file": 0.44,
+      "heap_used_mb": 9.22
+    }
+  },
+  "step_wasm_tests": {
+    "occt_wasm_init_ms": 25.86,
+    "files": [
+      {
+        "name": "cube_10x10x10_or_simple",
+        "source_url": "https://raw.githubusercontent.com/kovacsv/occt-import-js/main/test/testfiles/simple-basic-cube/cube.stp",
+        "file_bytes": 8010,
+        "single_parse_ms": 95.86,
+        "batch_20_total_ms": 137.87,
+        "batch_20_ms_per_file": 6.89,
+        "geometry": {
+          "success": true,
+          "mesh_count": 1,
+          "triangle_count": 12,
+          "bbox_mm": [
+            300,
+            300,
+            300
+          ],
+          "surface_area_mm2": 540000,
+          "volume_mm3": 27000000
+        },
+        "rss_mb_after": 175.02
+      },
+      {
+        "name": "as1_oc_214_assembly",
+        "source_url": "https://raw.githubusercontent.com/kovacsv/occt-import-js/main/test/testfiles/cax-if/as1_pe_203.stp",
+        "file_bytes": 136663,
+        "single_parse_ms": 107.16,
+        "batch_20_total_ms": 1773.36,
+        "batch_20_ms_per_file": 88.67,
+        "geometry": {
+          "success": true,
+          "mesh_count": 18,
+          "triangle_count": 3848,
+          "bbox_mm": [
+            5080,
+            2209.8,
+            3810
+          ],
+          "surface_area_mm2": 91357781.44,
+          "volume_mm3": 12548393527.6
+        },
+        "rss_mb_after": 85.02
+      }
+    ]
+  }
+}
