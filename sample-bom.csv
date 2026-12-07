@@ -1,0 +1,9 @@
+Part File,Qty,Material,Thickness_mm,Notes
+bracket-100x50-4holes.dxf,10,Carbon Steel,3,Deburr edges
+enclosure-panel-layers.dxf,5,Stainless Steel 304,2,Bend 90 deg on BEND_LINES
+plate-open-gap-dup.dxf,4,Carbon Steel,3,Run Auto-Fix before cutting
+flange-partial-overlap.dxf,4,Carbon Steel,4,Clean overlap
+cnc-billet-100x60x25.stp,6,Aluminum 6061,0,Clear anodize
+turned-shaft-od32x140.stp,8,Stainless Steel 304,0,Lathe turn Ra 1.6
+bracket-assembly-4parts-mm.stp,2,Aluminum 6061,0,Explode assembly BOM
+spacer-block-48x48x18.igs,12,Brass C360,0,IGES legacy part

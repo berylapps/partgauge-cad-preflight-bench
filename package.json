@@ -1,0 +1,23 @@
+{
+  "name": "partgauge-cad-preflight-bench",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "Open-source .DXF / .STEP / .IGES RFQ test packs, WebAssembly geometry benchmarks, and independent Playwright zero-upload CSP verification script for PartGauge.",
+  "scripts": {
+    "verify:zero-upload": "node scripts/verify-zero-upload-csp.mjs"
+  },
+  "keywords": [
+    "cad",
+    "dxf",
+    "step",
+    "iges",
+    "opencascade",
+    "wasm",
+    "laser-cutting",
+    "cnc",
+    "zero-upload",
+    "csp"
+  ],
+  "homepage": "https://partgauge.berylapps.com/"
+}
